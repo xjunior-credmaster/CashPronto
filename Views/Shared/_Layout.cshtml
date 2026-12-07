@@ -197,6 +197,38 @@
                     transform: rotate(360deg);
                 }
             }
+
+            /* BOTÃO AJUDA (gd-nav-link) */
+            .gd-nav-link {
+                display: flex;
+                align-items: center;
+                padding: 13px 14px;
+                border-radius: 9px;
+                text-decoration: none;
+                color: #24415f;
+                font-weight: 600;
+                transition: .2s;
+                font-size: 14px;
+                white-space: nowrap;
+            }
+
+            .gd-nav-link-left {
+                display: flex;
+                align-items: center;
+                gap: 13px;
+            }
+
+            .gd-nav-link i {
+                width: 21px;
+                text-align: center;
+                font-size: 17px;
+            }
+
+            .gd-nav-link:hover,
+            .gd-nav-link.active {
+                color: #fff !important;
+                background: var(--sg-green) !important;
+            }
     </style>
     @RenderSection("Styles", required: false)
 </head>
@@ -220,7 +252,9 @@
 
             <!-- LOGOTIPO OFICIAL DA EMPRESA -->
             <a asp-controller="Home" asp-action="Index" class="sg-brand" id="logoBrand">
-                <img src="~/images/logo.png" alt="Cash Pronto" style="max-height: 38px; width: auto;" />
+              @*   <img src="~/images/logo.png" alt="Cash Pronto" style="max-height: 38px; width: auto;" /> *@
+
+                <img src="~/images/logo.png?v=2" alt="Cash Pronto" style="max-height: 38px; width: auto;" />
             </a>
         </div>
 
@@ -347,6 +381,9 @@
                     </a>
                 }
 
+                <a asp-controller="Home" asp-action="Ajuda" class="gd-nav-link mt-1">
+                    <span class="gd-nav-link-left"><i class="fa-regular fa-circle-question"></i> Ajuda</span>
+                </a>
                 <!-- TERMINAR SESSÃO (Disponível em ambos os estados) -->
                 <form asp-controller="Login" asp-action="TerminarSessao" method="post" class="d-inline mt-2">
                     <button type="submit" class="dropdown-item text-danger py-2 d-flex align-items-center gap-2 border-0 bg-transparent w-100 fw-semibold" style="font-size: 14px; padding-left: 14px;">

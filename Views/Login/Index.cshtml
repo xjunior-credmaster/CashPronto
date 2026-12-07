@@ -117,6 +117,36 @@
                     color: #fff;
                 }
 
+            .suporte-login-box {
+                margin-top: 22px;
+                padding-top: 14px;
+                border-top: 1px solid var(--sg-border);
+                font-size: 11.5px;
+                color: #5a6b82;
+                line-height: 1.5;
+            }
+
+            .suporte-item {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                gap: 6px;
+                margin-top: 6px;
+            }
+
+            .suporte-link {
+                color: var(--sg-text);
+                text-decoration: none;
+                font-weight: 600;
+                display: inline-flex;
+                align-items: center;
+                gap: 4px;
+            }
+
+                .suporte-link:hover {
+                    color: var(--sg-green);
+                }
+
             @@media (max-width: 991px) {
                 .login-left {
                     display: none;
@@ -206,6 +236,23 @@
                         </a>
                     </div>
                 </form>
+
+                <!-- CONTACTOS DE SUPORTE -->
+                <div class="suporte-login-box">
+                    <div>Para qualquer suporte contacte os programadores da <strong>Nael Consultoria Lda</strong>:</div>
+                    <div class="suporte-item">
+                        <span class="fw-semibold text-dark">Xavier Cuna Junior</span>
+                        <a href="tel:+258866979539" class="suporte-link"><i class="fa-solid fa-phone text-primary"></i>866979539</a>
+                        <a href="https://wa.me/258866979539" target="_blank" rel="noopener noreferrer" class="suporte-link"><i class="fa-brands fa-whatsapp text-success"></i>WhatsApp</a>
+                        <a href="mailto:xjuniorcuna@gmail.com" class="suporte-link"><i class="fa-regular fa-envelope text-warning"></i>xjuniorcuna@gmail.com</a>
+                    </div>
+                    <div class="suporte-item">
+                        <span class="fw-semibold text-dark">Velma Sara</span>
+                        <a href="tel:+258866979538" class="suporte-link"><i class="fa-solid fa-phone text-primary"></i>866979538</a>
+                        <a href="https://wa.me/258866979538" target="_blank" rel="noopener noreferrer" class="suporte-link"><i class="fa-brands fa-whatsapp text-success"></i>WhatsApp</a>
+                        <a href="mailto:velma.frederico@gmail.com" class="suporte-link"><i class="fa-regular fa-envelope text-warning"></i>velma.frederico@gmail.com</a>
+                    </div>
+                </div>
             </div>
 
         </div>

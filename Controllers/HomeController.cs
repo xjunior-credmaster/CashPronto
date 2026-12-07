@@ -15,7 +15,11 @@ namespace Analise.Controllers
         {
             _context = context ?? throw new ArgumentNullException(nameof(context));
         }
-
+        [HttpGet]
+        public IActionResult Ajuda()
+        {
+            return View();
+        }
         public async Task<IActionResult> Index()
         {
             var usuarioId = HttpContext.Session.GetInt32("UsuarioId");
